@@ -8,7 +8,7 @@
 * gcc 13.2 (latest always)
 * Windows 10 22H2 not 11
 * qBitTorrent 4.6.0 (latest always)
-* VLC 3.0.18 (latest always)
+* VLC 3.0.19 (latest always)
 * DBeaver 23.2.1 community (latest always)
 * DOS cat
 * MindManager 21.0.261
@@ -20,7 +20,7 @@
 * Visual Code
 * Microsoft SQL Server
 * cygwin (breaks Qt minGW build if anywhere in path)
-* X-plorer (FireTV) 4.31 ($6)
+* X-plorer (FireTV) 4.31 ($6) (dead)
 # Tools Tried Using but Failed
 * boost 1.83.0 (stacktrace)
 * MSYS2
@@ -31,3 +31,7 @@
 * QT Test
 # Tools Halfheartedly Trying
 * ERwin Data Modeler
+# Dead Tools I'm Using
+* ERwin
+* X-plorer
+* MindManager
