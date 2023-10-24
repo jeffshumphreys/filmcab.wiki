@@ -15,12 +15,12 @@
 * GitHub
 * Jackett (latest always, autoupgrade)
 * Google Keep
+* X-plore (FireTV) 4.31 ($6) (dead, buggy)
 # Tools Not Using
 * Visual Studio
 * Visual Code
 * Microsoft SQL Server
 * cygwin (breaks Qt minGW build if anywhere in path)
-* X-plore (FireTV) 4.31 ($6) (dead)
 # Tools Tried Using but Failed
 * boost 1.83.0 (stacktrace)
 * MSYS2
