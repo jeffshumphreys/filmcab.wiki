@@ -20,7 +20,7 @@
 * Visual Code
 * Microsoft SQL Server
 * cygwin (breaks Qt minGW build if anywhere in path)
-* X-plorer (FireTV) 4.31 ($6) (dead)
+* X-plore (FireTV) 4.31 ($6) (dead)
 # Tools Tried Using but Failed
 * boost 1.83.0 (stacktrace)
 * MSYS2
@@ -33,5 +33,5 @@
 * ERwin Data Modeler
 # Dead Tools I'm Using
 * ERwin
-* X-plorer
+* X-plore
 * MindManager
