@@ -11,7 +11,7 @@
 * VLC 3.0.19 (latest always)
 * DBeaver 23.2.1 community (latest always)
 * DOS cat
-* MindManager 21.0.261
+* MindManager 21.0.261 (dead)
 * GitHub
 * Jackett (latest always, autoupgrade)
 * Google Keep
