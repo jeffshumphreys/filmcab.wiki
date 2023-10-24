@@ -29,3 +29,5 @@
 * FileBot ($6)
 * FFmpeg 6.0
 * QT Test
+# Tools Halfheartedly Trying
+* ERwin Data Modeler
