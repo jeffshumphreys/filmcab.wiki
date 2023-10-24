@@ -15,7 +15,7 @@
 * GitHub
 * Jackett (latest always, autoupgrade)
 * Google Keep
-* X-plore (FireTV) 4.31 ($6) (dead, buggy)
+* X-plore (FireTV) 4.32 ($6) (dead (?), buggy)
 # Tools Not Using
 * Visual Studio
 * Visual Code
