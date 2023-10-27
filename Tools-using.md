@@ -11,7 +11,6 @@
 * VLC 3.0.19 (latest always)
 * DBeaver 23.2.1 community (latest always)
 * DOS cat
-* MindManager 21.0.261 (dead)
 * GitHub
 * Jackett (latest always, autoupgrade)
 * Google Keep
@@ -25,13 +24,11 @@
 * boost 1.83.0 (stacktrace)
 * MSYS2
 # Tools Planning to Use
-* WebUI API
+* WebUI API (part of qBitTorrent)
 * FileBot ($6)
 * FFmpeg 6.0
 * QT Test
-# Tools Halfheartedly Trying
-* ERwin Data Modeler
 # Dead Tools I'm Using
-* ERwin
-* X-plore
-* MindManager
+* CA ERwin Data Modeler 7.3.0.1666 (2008)
+# Deprecating
+* MindManager 21.0.261 (ERDs work better for me for structural design)
