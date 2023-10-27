@@ -4,20 +4,24 @@
 * postgreSQL 15.4 not 16 (local)
 * pgAdmin 4.7.8 (latest always) (2023)
 * C++17/20/23, not sure which is fully active (latest always)
-* MinGW ?.? (latest always)
+* MinGW 11.0.1 MinGW-W64 x86_64-ucrt-mcf-seh (latest always) (under gcc)
 * gcc 13.2 (latest always)
 * Windows 10 22H2 not 11
 * qBitTorrent 4.6.0 (latest always) (I2P)
 * VLC 3.0.19 (latest always)
-* DBeaver 23.2.1 community (latest always)
+* DBeaver 23.2.2 community (latest always) (Oct 2023)
 * DOS cat
 * GitHub
-* Jackett (latest always, autoupgrade)
+* Jackett 0.21.1078 (latest always, autoupgrade)
 * Google Keep
-* X-plore (FireTV) 4.32 ($6) (dead (?), buggy)
+* X-plore (FireTV) 4.32 ($6) (almost dead, buggy)
+
 # Dead Tools I'm Using
-* CA ERwin Data Modeler 7.3.0.1666 (2008)
+
+* CA ERwin Data Modeler 7.3.0.1666 (dead) (2008)
+
 # Tools Not Using
+
 * Visual Studio
 * Visual Code
 * Microsoft SQL Server
