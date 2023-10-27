@@ -39,6 +39,6 @@
 * FFmpeg 6.0
 * QT Test
 
-# Deprecating
+# Tools I Stopped Using
 
 * MindManager 21.0.261 (ERDs work better for me for structural design)
