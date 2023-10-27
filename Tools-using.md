@@ -6,7 +6,7 @@
 * C++17/20/23, not sure which is fully active (latest always)
 * MinGW 11.0.1 MinGW-W64 x86_64-ucrt-mcf-seh (latest always) (under gcc)
 * gcc 13.2 (latest always)
-* Windows 10 22H2 not 11
+* Windows 10.0.19045 22H2 not 11
 * qBitTorrent 4.6.0 (latest always) (I2P)
 * VLC 3.0.19 (latest always)
 * DBeaver 23.2.2 community (latest always) (Oct 2023)
