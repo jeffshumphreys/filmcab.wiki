@@ -20,6 +20,8 @@
 
 * CA ERwin Data Modeler 7.3.0.1666 (dead) (2008)
 
+# Tools I'm Considering
+* ddlx PostgreSQL extension 0.27.0 (Oct 2023) "DDL eXtractor functions for PostgreSQL" on PGXN
 # Tools Not Using
 
 * Visual Studio
@@ -29,10 +31,14 @@
 # Tools Tried Using but Failed
 * boost 1.83.0 (stacktrace)
 * MSYS2
+
 # Tools Planning to Use
+
 * WebUI API (part of qBitTorrent)
 * FileBot ($6)
 * FFmpeg 6.0
 * QT Test
+
 # Deprecating
+
 * MindManager 21.0.261 (ERDs work better for me for structural design)
