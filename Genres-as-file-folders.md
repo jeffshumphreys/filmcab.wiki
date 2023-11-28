@@ -19,6 +19,8 @@ For other folders I use the show name and then S01, S02 and so on.
 # _Sci Fi
 All the science fiction has been moved  here.  This is stuff that's not Camp or cheesy.  Comedic scifi goes more under comedy.
 
-# _
+# _Spy
+Smiley's people, Mission Impossible.
+
 And so on.
 The key is that all movies have to be under a “_” folder so as to ease scrolling on the FireTV file explorer.
