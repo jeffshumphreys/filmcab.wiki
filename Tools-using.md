@@ -1,6 +1,6 @@
 # Tools Currently Using
 * Qt 6.5.3, not 6.6 yet
-    * 
+    * windeployqt gathers all the dlls into the final exe directory. Not really that many or that big.
 * Qt Creator 11.0.3 (latest always) (Sep 2023)
 * postgreSQL 15.4 not 16 (local)
 * pgAdmin 4.7.8 (latest always) (2023) (for not table work, types, enums, ddl creation)
@@ -8,7 +8,12 @@
 * MinGW 11.0.1 MinGW-W64 x86_64-ucrt-mcf-seh (latest always) (under gcc)
 * gcc 13.2 (latest always)
 * Windows 10.0.19045 22H2 not 11
-* qBitTorrent 4.6.0 (latest always) (I2P)
+* qBitTorrent 4.6.1 (latest always) (I2P) - GNU General Public License, version 3 or GPLv3+
+       * Qt 6.4.2
+       * libtorrent-rasterbar 1.2.19.0
+       * Boost 1.83.0
+       * OpenSSL 1.1.1w
+       * zlib 1.3
 * VLC 3.0.19 (latest always)
 * DBeaver 23.2.2 community (latest always) (Oct 2023)
 * (DOS cat) (not much)
