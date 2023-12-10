@@ -7,3 +7,11 @@
 # Full TMDB Movies Dataset 2023 (930K Movies)
 * Lost this link for a while. A lot of these TMDBIDs are no longer found online.
 * Basis for my movie starting set. I'll add IMDB info to it.
+# MovieLens
+* Reviews on TMDB Movies.
+* https://grouplens.org/datasets/movielens/latest/
+# Wikidata
+* Will have to figger how to extract meaningful data.
+# Netflix Prize Data
+# PosterLens 25M
+* 40 GB. But I love posters. If I see a poster I go "Oh! I saw that movie!"  It's about the memories.
