@@ -7,6 +7,7 @@
 # Full TMDB Movies Dataset 2023 (930K Movies)
 * Lost this link for a while. A lot of these TMDBIDs are no longer found online.
 * Basis for my movie starting set. I'll add IMDB info to it.
+* Fascinating what you learn when you actually do: Many attributes have been deleted for movies online.  Must be Run DMC.
 # MovieLens
 * Reviews on TMDB Movies.
 * https://grouplens.org/datasets/movielens/latest/
