@@ -15,3 +15,9 @@
 # Netflix Prize Data
 # PosterLens 25M
 * 40 GB. But I love posters. If I see a poster I go "Oh! I saw that movie!"  It's about the memories.
+* https://www.kaggle.com/datasets/aptlin/posterlens-25m
+
+
+***
+
+Any suggestions?
