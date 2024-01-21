@@ -8,7 +8,7 @@
     1. YouTube
 
 1. Add new stuff if a good idea
-    1. No downloads active then yes.
+    1. No downloads active then yes. If there's some massive 100GB payload and I want it to finish, then no new stuff.
     1. Waiting for stalled or Getting metadata to run, hoping no active downloads means they might run, is fruitless.
     1. Check keep list for things written down yesterday as interesting.  Chances are they're not.
 
