@@ -25,7 +25,7 @@
     1. Missing years?
 
 1. Open VS Code
-    1. Gets your mind going.
+    1. Gets your mind going. Probably had something running overnight, check it.
 
 1. Open DrawIO
     1. Check the process flow(s). It's out-of-date. Update it.
