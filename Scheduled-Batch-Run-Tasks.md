@@ -12,11 +12,11 @@
 1. ✅delete_missing_directory_entries
 1. ✅scan_file_directories_for_files
 1. ✅delete_file_entries_in_deleted_directories
-1. 🚧delete_references_to_missing_files
-1. fill_in_any_missing_file_hashes
+1. ✅delete_references_to_missing_files
+1. 🚧fill_in_any_missing_file_hashes
 1. extract_genres_from_file_paths
-1. vacuum_database
-1. backup_database
+1. 🚧vacuum_database
+1. 🚧backup_database
 1. zzz_end_batch_run_session
 1. update batch_run_session table. Close session.
 1. monitor_running_batch_run_session
