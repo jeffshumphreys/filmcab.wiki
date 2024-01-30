@@ -10,9 +10,9 @@
 1. ✅pull_scheduled_task_definitions
 1. export_project_scheduled_task_definition_xml
 1. ✅delete_missing_directory_entries
-1. 🚧scan_file_directories_for_files
-1. delete_file_entries_in_deleted_directories
-1. delete_references_to_missing_files
+1. ✅scan_file_directories_for_files
+1. ✅delete_file_entries_in_deleted_directories
+1. 🚧delete_references_to_missing_files
 1. fill_in_any_missing_file_hashes
 1. extract_genres_from_file_paths
 1. vacuum_database
