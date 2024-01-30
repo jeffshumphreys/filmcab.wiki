@@ -54,6 +54,7 @@
 * PGXN - extensions to postgres not installing on Windows.
     * ddlx PostgreSQL extension 0.27.0 (Oct 2023) "DDL eXtractor functions for PostgreSQL" on PGXN (failed to install)
 * pip - installed packages, but then I didn't use, or couldn't.
+* Navicat Premium 16.1.2 - Failed. crashed on model gen.
 
 # Tools Planning to Use
 
