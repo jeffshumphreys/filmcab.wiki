@@ -1,6 +1,5 @@
 # These are the PowerShell scripts and Windows Task Scheduler Tasks I've begun consolidating:
-1. sanity_check_before_connection
-    - on windows;task scheduler history enabled;space;
+1. __sanity_check_before_connection
 1. ✅_set_new_batch_run_session_id
 1. ✅back_up_unbackedup_published_media
 1. ✅scan_for_file_directories
