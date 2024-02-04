@@ -49,6 +49,8 @@
 * Visual Studio
 * Microsoft SQL Server
 * Visio, LucidChart
+* ChatGPT, AI
+* Azure, AWT
 
 # Tools Tried Using but Failed
 * MindManager, ERwin
@@ -65,10 +67,11 @@
 * FFmpeg 6.0 (if needed to extract video meta data like resolution)
 * Pester
 * Kubuntu (another machine)
+* Mac (have the other machine)
 
 # Tools I Stopped Using
 * MindManager 21.0.261 (ERDs work better for me for structural design)
-* FileBot ($6) Bought. Fakes you out that you can use it for free, but it won't fix a name til you do buy. And the output is COMPLETELY UNCONFIGURABLE.
+* FileBot ($6) Bought. Fakes you out that you can use it for free, but it won't fix a name til you buy. And the output is COMPLETELY UNCONFIGURABLE.
 * gcc, mingw, Qt.  Too hard for me.  Too many errors were slipping by because I couldn't wrap my head around the complexity.
 * Moving towards stopping ERwin use since it doesn't have PostgreSQL support, and it's very buggy in round-trip engineering.
 * ERwin
