@@ -25,10 +25,14 @@
 
 ### Video Play
 * VLC 3.0.20 (latest always)
-* X-plore (FireTV) 4.32 ($6) (almost dead, buggy as hell)
+* X-plore (FireTV) 4.32 ($6) (almost dead, buggy as hell, getting WORSE)
 
 ### Scheduling
 * Windows Task Scheduler
+
+### User Interface
+* Excel
+* Google Keep
 
 ### Code Repository
 * GitHub
@@ -37,24 +41,23 @@
 ### Design
 * draw.io v22.1.2 for flowcharting the bigger picture, all the different tasks, logging files found, downloaded, starting downloads, renaming, publishing, pulling TMDB and IMDB metadata and loading and splitting json into columns, etc.
 * Google Keep (less, hope to replace with actual app)
+* Navicat Premium 16.1.2 - Works Now? Iffy with round-trip gen, but works if I'm delicate.
 
 # Tools I'm Considering
-* 
 
 # Tools Will Not Be Using
-
 * Visual Studio
 * Microsoft SQL Server
+* Visio, LucidChart
 
 # Tools Tried Using but Failed
-
+* MindManager, ERwin
 * boost 1.83.0 (stacktrace)
 * cygwin (breaks Qt minGW build if anywhere in path, though probably a partial install might work)
 * MSYS2
 * PGXN - extensions to postgres not installing on Windows.
     * ddlx PostgreSQL extension 0.27.0 (Oct 2023) "DDL eXtractor functions for PostgreSQL" on PGXN (failed to install)
 * pip - installed packages, but then I didn't use, or couldn't.
-* Navicat Premium 16.1.2 - Failed. crashed on model gen.
 
 # Tools Planning to Use
 
@@ -64,12 +67,11 @@
 * Kubuntu (another machine)
 
 # Tools I Stopped Using
-
 * MindManager 21.0.261 (ERDs work better for me for structural design)
 * FileBot ($6) Bought. Fakes you out that you can use it for free, but it won't fix a name til you do buy. And the output is COMPLETELY UNCONFIGURABLE.
 * gcc, mingw, Qt.  Too hard for me.  Too many errors were slipping by because I couldn't wrap my head around the complexity.
 * Moving towards stopping ERwin use since it doesn't have PostgreSQL support, and it's very buggy in round-trip engineering.
-
+* ERwin
 # Tools I may Need Someday
 
 * (DOS cat) (not much)
