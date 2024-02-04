@@ -43,22 +43,25 @@
 ## Event Driven
 1. trap_new_scheduled_task_definitions
 
-## metadata import processing
+## Metadata import processing
 1. pull_new_tmdb_metadata
+1. scrape_tmdb_metadata_history
 1. pull_imdb_dumps
+1. scrape_imdb_metadata
 1. pull_new_omdb_metadata
+1. pull_wikidata_metadata
+1. pull_wikiquote_metadata
 1. pull_new_file_entries_into_video_table
 1. normalize_video_file_names_to_titles
 1. merge_metadata_into_video_files
 1. extract_metadata_from_files
+
+## Source Content
+
 1. pull_torrent_download_status
 1. scan_sources_for_spreadsheet_entries
 1. scrape_source_metadata
-1. scrape_imdb_metadata
 1. generate_alternate_calculable_titles
-1. pull_wikidata_metadata
-1. pull_wikiquote_metadata
 1. identify_best_seeders
 1. identify_worst_trackers
-1. scrape_tmdb_metadata_history
 1. count_seasons_and_episodes
