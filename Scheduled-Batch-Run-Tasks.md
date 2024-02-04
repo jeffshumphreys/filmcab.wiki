@@ -1,4 +1,10 @@
 # These are the PowerShell scripts and Windows Task Scheduler Tasks I've begun consolidating:
+## database maintenance
+1. ✅vacuum_database
+1. ✅backup_database
+1. ✅dump_database_ddl
+
+## file maintenance
 1. ✅_start_new_batch_run_session
 1. ✅back_up_unbackedup_published_media
 1. ✅scan_for_file_directories
@@ -13,8 +19,6 @@
 1. ✅delete_references_to_missing_files
 1. ✅populate_any_missing_file_hashes
 1. 🚧extract_genres_from_file_paths
-1. 🚧vacuum_database
-1. 🚧backup_database
 1. 🚧zzz_end_batch_run_session
 1. update batch_run_session table. Close session.
 1. monitor_running_batch_run_session
