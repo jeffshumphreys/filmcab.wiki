@@ -14,6 +14,7 @@
 1. ✅delete_references_to_missing_files
 1. ✅populate_any_missing_file_hashes
 1. ✅extract_genres_from_file_paths
+1. 💡physically_delete_published_crap
 1. 🚧link_files_across_search_paths
 1. delete_duplicate_payloads
 1. delete_backups_no_longer_published
