@@ -34,7 +34,7 @@
 * Excel
 * Google Keep
 
-### Code Repository
+### Source Control
 * GitHub
 * git 2.42.0.windows.2
 
