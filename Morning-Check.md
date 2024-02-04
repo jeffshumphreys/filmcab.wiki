@@ -1,6 +1,6 @@
 ## Morning Check
 ### Open Office Door
-    1. Did the computer reboot into a locked state and so didn't restart qBitTorrent? Login and restart.
+1. Did the computer reboot into a locked state and so didn't restart qBitTorrent? Login and restart.
 
 ### Check Download Status
 1. **qBitTorrent**
