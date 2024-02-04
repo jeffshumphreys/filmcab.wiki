@@ -14,7 +14,7 @@
 1. ✅delete_references_to_missing_files
 1. ✅populate_any_missing_file_hashes
 1. ✅extract_genres_from_file_paths
-1. delete_duplicate_backups
+1. delete_backups_no_longer_published
 1. convert_published_duplicates_to_hard_links
 1. report_unpublished_files
 1. 🚧zzz_end_batch_run_session
