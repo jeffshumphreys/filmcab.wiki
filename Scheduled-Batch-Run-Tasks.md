@@ -2,7 +2,7 @@
 ## database maintenance
 1. ✅vacuum_database
 1. ✅backup_database
-1. ✅dump_database_ddl
+1. 🤔restart_database_server
 
 ## file maintenance
 1. ✅_start_new_batch_run_session
@@ -13,11 +13,10 @@
 1. ✅delete_file_entries_in_deleted_directories
 1. ✅delete_references_to_missing_files
 1. ✅populate_any_missing_file_hashes
+1. 💡delete_dup_backups_not_published
 1. ✅extract_genres_from_file_paths
 1. 💡physically_delete_published_crap
 1. 🚧link_files_across_search_paths
-1. delete_duplicate_payloads
-1. delete_backups_no_longer_published
 1. convert_published_duplicates_to_hard_links
 1. report_unpublished_files
 1. 🚧zzz_end_batch_run_session
