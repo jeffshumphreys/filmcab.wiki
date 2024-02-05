@@ -22,30 +22,26 @@
 1. 🚧zzz_end_batch_run_session
 
 ## video file maintenance
+1. pull_new_file_entries_into_videos
 1. link_subtitles_to_videos
-1. remove_video_files_stale_locks
+1. normalize_video_file_names_to_titles
+1. extract_metadata_from_files_into_video_files
+1. count_seasons_and_episodes
+
+## video maintenance
+1. generate_alternate_calculable_titles
 
 ## schedule maintenance
 1. ✅pull_new_scheduled_task_events
 1. ✅pull_scheduled_task_definitions
 1. export_project_scheduled_task_definition_xml
 
-## user excel interface import processing
+## import metadata
 1. ✅load_user_excel_interface
 1. validate_user_excel_interface_quality
 1. update_spreadsheet_with_new_files
-
-## keep list import processing
 1. pull_keep_list
 1. merge_keep_list_into_spreadsheet
-
-## Polling
-1. monitor_running_batch_run_session
-
-## Event Driven
-1. trap_new_scheduled_task_definitions
-
-## Metadata import processing
 1. pull_new_tmdb_metadata
 1. scrape_tmdb_metadata_history
 1. pull_imdb_dumps
@@ -53,17 +49,24 @@
 1. pull_new_omdb_metadata
 1. pull_wikidata_metadata
 1. pull_wikiquote_metadata
-1. pull_new_file_entries_into_video_table
-1. normalize_video_file_names_to_titles
 1. merge_metadata_into_video_files
-1. extract_metadata_from_files
 
-## Source Content
-
+## download maintenance
 1. pull_torrent_download_status
 1. scan_sources_for_spreadsheet_entries
 1. scrape_source_metadata
-1. generate_alternate_calculable_titles
 1. identify_best_seeders
 1. identify_worst_trackers
-1. count_seasons_and_episodes
+1. cancel_overdue_downloads
+
+## video player maintenance
+1. remove_video_files_stale_locks
+
+## server maintenance
+1. 🤔restart_host
+
+## polling
+1. monitor_running_batch_run_session
+
+## event driven
+1. trap_new_scheduled_task_definitions
