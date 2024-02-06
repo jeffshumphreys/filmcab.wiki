@@ -16,7 +16,7 @@
 1. 💡delete_dup_backups_not_published
 1. ✅extract_genres_from_file_paths
 1. 💡physically_delete_published_crap
-1. 🚧link_files_across_search_paths
+1. 🚧link_files_across_flow_stages
 1. convert_published_duplicates_to_hard_links
 1. report_unpublished_files
 1. 🚧zzz_end_batch_run_session
